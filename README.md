@@ -60,7 +60,7 @@ I developed a Microsoft Power Automate workflow that:
 
 The solution replaced manual email forwarding with structured automated notifications and routing.
 
-It helped streamline communication between reviewers and approvers, supported more consistent request handling and reduced repetitive administrative activities.
+The workflow was designed to streamline communication between reviewers and approvers, support more consistent request handling and reduce repetitive administrative activities.
 
 No quantified time or cost savings are claimed because historical performance measurements are not available.
 
