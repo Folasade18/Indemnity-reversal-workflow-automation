@@ -40,7 +40,7 @@ All names and application IDs are fictional.
 2. Confirm that the request details are captured.
 3. Verify that the designated reviewer receives the notification.
 4. Simulate the reviewer's application ID submission.
-5. Verify that the reviewer can be matched against the Excel mapping table.
+5. Verify that the reviewer can be matched against the Google Sheets mapping table.
 6. Confirm that the correct approver is identified.
 7. Verify the approver notification.
 8. Repeat the process with missing and invalid mapping records.
@@ -51,7 +51,17 @@ Actual test results should be recorded after executing the demonstration.
 
 | Test ID | Status | Comments |
 |---|---|---|
-| TC01–TC10 | Pending | Awaiting demonstration implementation |
+| TC01 | Passed | Request submitted and details captured successfully |
+| TC02 | Passed | Assigned reviewer received email notification |
+| TC03 | Passed | Reviewer application ID submission captured successfully |
+| TC04 | Passed | Correct approver identified using reviewer mapping |
+| TC05 | Passed | Corresponding approver received email notification |
+| TC06 | Pending | Missing reviewer mapping test not yet performed |
+| TC07 | Pending | Missing approver email test not yet performed |
+| TC08 | Pending | Incomplete form submission test not yet performed |
+| TC09 | Pending | Duplicate application ID test not yet performed |
+| TC10 | Pending | Email delivery failure test not yet performed |
+
 
 ## 6. Conclusion
 
