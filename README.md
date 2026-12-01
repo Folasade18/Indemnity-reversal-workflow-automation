@@ -66,22 +66,30 @@ No quantified time or cost savings are claimed because historical performance me
 
 ## Portfolio Demonstration
 
-This repository will also contain an independently recreated demonstration using fictional data.
+The original workflow described above was developed during my banking experience using Microsoft Forms, Power Automate, Outlook and Excel.
 
-The demonstration will include:
+To demonstrate the process without exposing confidential banking information, I recreated a separate working simulation using Google Forms, Google Sheets, Google Apps Script and Gmail. The demonstration uses fictional names, email addresses and transaction details.
 
-- A sample reviewer-to-approver mapping table.
-- A simulated request submission process.
-- Automated routing logic.
-- Workflow documentation.
-- Testing scenarios.
+The demonstration currently supports:
 
-**Important:** The demonstration is separate from the original Sterling Bank implementation. No confidential banking information, internal configurations, customer records or proprietary documents are included.
+- Capturing indemnity reversal requests through a Google Form.
+- Recording submitted requests in Google Sheets.
+- Identifying the assigned reviewer from a mapping table and sending an email notification.
+- Capturing reviewer-submitted application IDs through a second form.
+- Identifying the corresponding approver dynamically and sending an email notification.
+
+Both the reviewer and approver email notification stages have been tested successfully using fictional records.
+
+This Google-based demonstration is a portfolio recreation. It is not the original Sterling Bank system and is not connected to any bank environment.
 
 ## Project Status
 
-Professional case study documented. Recreated demonstration and supporting project files are in development.
-
+- Original workflow case study documented.
+- Workflow diagram and supporting documentation added.
+- Google-based portfolio demonstration built and tested.
+- Reviewer notification automation tested successfully.
+- Dynamic approver identification and notification tested successfully.
+- Additional test scenarios and documentation are still in progress.
 ## Author
 
 **Folasade Ayeni**
