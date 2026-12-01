@@ -27,6 +27,7 @@ I developed a Microsoft Power Automate workflow that:
 - Automatically notified the appropriate approver through Outlook.
 
 ## Workflow Process
+![Indemnity Reversal Workflow Diagram](workflow-diagram.png)
 
 1. An indemnity reversal request was submitted through Microsoft Forms.
 2. Power Automate notified the designated reviewer via Outlook.
